@@ -15,3 +15,5 @@ From the repository root run `python -m http.server 8000 --bind 127.0.0.1` and o
 ## Files
 
 The 7 listings in [catalog.json](catalog.json) map local photos to public Instagram posts. HTML is prebuilt and embeds this catalog. Editing the JSON alone will not regenerate it. Fonts and license files are included.
+
+Ready to deploy — 2026-12-27
